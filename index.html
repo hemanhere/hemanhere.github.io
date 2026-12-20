@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <title>花咲くれは 歌唱記録</title>
-  <meta name="description" content="非官方整理的花咲くれは歌單網站，收錄歌回演唱紀錄與翻唱歌曲，提供歌曲搜尋及 YouTube 配信連結。">
+  <meta name="description" content="非官方的花咲くれは歌單整理站，提供查找歌回曲目、翻唱曲目與快速回顧ＶＯＤ。">
   <meta property="og:site_name" content="花咲くれは 歌唱記録">
   <link rel="canonical" href="https://hemanhere.github.io/">
 
@@ -20,55 +20,132 @@
 
   <link rel="stylesheet" href="/oshi-no-song-list/style.css?v=20261212-navigation">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@700&amp;display=swap">
+
   <style>
-  .menu-container h1[lang="ja"],
-  .about-hero h2[lang="ja"] {
-    font-family: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", sans-serif;
-    font-weight: 700;
-  }
+    .menu-container h1[lang="ja"],
+    .home-intro h2[lang="ja"] {
+      font-family: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", sans-serif;
+      font-weight: 700;
+    }
+
+    .home-panel {
+      width: calc(100% - var(--page-gutter) - var(--page-gutter));
+      max-width: 960px;
+      margin-top: clamp(1rem, 4vw, 3rem);
+      padding: clamp(1.25rem, 4vw, 2.75rem);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+
+    .home-intro h2 {
+      font-size: clamp(1.65rem, 4.5vw, 2.5rem);
+      line-height: 1.25;
+    }
+
+    .home-intro p {
+      max-width: 42rem;
+      margin-top: 0.875rem;
+      line-height: 1.8;
+    }
+
+    .home-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-top: 1.5rem;
+    }
+
+    .home-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      min-height: 44px;
+      padding: 0.625rem 1.125rem;
+      border: 1px solid var(--brand);
+      border-radius: 8px;
+      color: var(--brand);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .home-link:hover {
+      background: var(--brand-soft);
+    }
+
+    .home-link-primary {
+      background: var(--brand);
+      color: #fff;
+    }
+
+    .home-link-primary:hover {
+      background: var(--brand-hover);
+    }
+
+    .home-original {
+      margin-top: clamp(2rem, 5vw, 3rem);
+    }
+
+    .home-original h3 {
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid var(--brand);
+      font-size: 1.25rem;
+    }
+
+    .home-original p {
+      margin-top: 0.75rem;
+      line-height: 1.8;
+    }
+
+    @media (max-width: 479px) {
+      .home-link {
+        width: 100%;
+      }
+    }
   </style>
 </head>
 
 <body>
-
   <header class="top-bar">
     <div class="menu-container">
       <h1 lang="ja">花咲くれは 歌唱記録</h1>
       <button id="menuToggleBtn" class="menu-btn">☰ MENU</button>
 
       <nav id="menuNav" class="menu-dropdown hidden">
-        <a href="/oshi-no-song-list/">🎵 歌單列表 </a>
-        <a href="/oshi-no-song-list/covers.html">🎙️ 翻唱歌曲 </a>
-        <a href="#" onclick="alert('數據分析頁面開發中！'); return false;">📊 數據分析 </a>
+        <a href="/oshi-no-song-list/">🎵 歌單列表</a>
+        <a href="/oshi-no-song-list/covers.html">🎙️ 翻唱歌曲</a>
+        <a href="#" onclick="alert('數據分析頁面開發中！'); return false;">📊 數據分析</a>
         <a href="/oshi-no-song-list/about.html">ℹ️ 關於</a>
       </nav>
     </div>
   </header>
 
-  <main class="container about-container">
-
-    <div class="about-hero">
+  <main class="container home-panel">
+    <section class="home-intro">
       <h2 lang="ja">花咲くれは 歌唱記録</h2>
-      <p> 非官方的花咲くれは歌單整理，提供查找歌回曲目、翻唱曲目與快速回顧ＶＯＤ。</p>
-    </div>
+      <p>非官方的花咲くれは歌單整理站，提供查找歌回曲目、翻唱曲目與快速回顧ＶＯＤ</p>
 
-    <section class="about-section">
-      <h3>原創曲</h3>
-      <p><strong>花咲くれは</strong>原創曲上線準備中。</p>
-
-      <div class="sns-links">
-        <a href="/oshi-no-song-list/" class="btn-link">🎵 查看歌單列表</a>
-        <a href="/oshi-no-song-list/covers.html" class="btn-link">🎙️ 查看翻唱歌曲</a>
+      <div class="home-links">
+        <a href="/oshi-no-song-list/" class="home-link home-link-primary">
+          <span aria-hidden="true">🎵</span> 查看歌單列表
+        </a>
+        <a href="/oshi-no-song-list/covers.html" class="home-link">
+          <span aria-hidden="true">🎙️</span> 查看翻唱歌曲
+        </a>
       </div>
     </section>
 
+    <section class="home-original">
+      <h3>原創曲</h3>
+      <p><strong>花咲くれは</strong>原創曲上線準備中。</p>
+    </section>
   </main>
 
   <footer class="site-footer">
-    <p>© 2026 <span class="footer-brand">Heman</span> / 非官方整理網站 </p>
+    <p>© 2026 <span class="footer-brand">Heman</span> / 非官方整理網站</p>
   </footer>
 
   <script src="/oshi-no-song-list/common.js?v=20261204-render"></script>
-
 </body>
 </html>
